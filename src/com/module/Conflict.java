@@ -6,6 +6,6 @@ public class Conflict {
     int age;
 
     public void demo() {
-        System.out.println("vendor's service");
+        System.out.println("vendor is working");
     }
 }
