@@ -5,6 +5,6 @@ public class Conflict{
     private String name;
     int age;
     public void demo() {
-        System.out.println("vendor service");
+        System.out.println("Hello from MAIN branch");
     }
 }
