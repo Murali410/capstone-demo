@@ -5,6 +5,6 @@ public class Conflict{
     private String name;
     int age;
     public void demo() {
-        System.out.println("admin service");
+        System.out.println("vendor service");
     }
 }
